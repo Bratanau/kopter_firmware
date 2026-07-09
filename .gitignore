@@ -1,0 +1,6 @@
+*.hex
+*.elf
+build/
+.cache/
+.core
+.libs
